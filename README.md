@@ -1,6 +1,6 @@
 # Raheel Ahmed
 
-Product manager in San Francisco. I build small AI projects to learn how things actually work: agents, evals, inference, and agent payments.
+Building something new. I'm exploring AI infrastructure: how inference gets served and priced, how agents get evaluated before they ship, and how agents move money safely. I learn by building small projects and measuring them.
 
 **Start here**
 
@@ -8,4 +8,6 @@ Product manager in San Francisco. I build small AI projects to learn how things 
 2. [real-estate-evals](https://github.com/raheeldeal/real-estate-evals): a full evals loop for a tool-using agent. Prompt fixes took acceptable answers from 26% to 64%.
 3. [inference-platform](https://github.com/raheeldeal/inference-platform): a laptop-sized LLM serving platform to load-test, break and autoscale.
 
-Also: [policy-copilot](https://github.com/raheeldeal/policy-copilot) (plain English to wallet policies, with evals), [podbite](https://github.com/raheeldeal/podbite) (whole-podcast synthesis), [ai-creator-market](https://github.com/raheeldeal/ai-creator-market) (Stripe Connect marketplace), [agent-approval-desk](https://github.com/raheeldeal/agent-approval-desk) (human approval for agent purchases).
+Before this I led product at Turnkey and Kraken.
+
+**Reach me:** [LinkedIn](https://www.linkedin.com/in/raheelahmed1/)
